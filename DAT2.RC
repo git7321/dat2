@@ -1,0 +1,10 @@
+#include <windows.h>
+#include <ntverp.h>
+
+#define VER_FILETYPE             VFT_APP
+#define VER_FILESUBTYPE          VFT2_UNKNOWN
+#define VER_FILEDESCRIPTION_STR  "Fallout file packer/unpacker"
+
+#define VER_INTERNALNAME_STR     "dat2.exe"
+#define VER_ORIGINALFILENAME_STR "dat2.exe"
+#include <common.ver>
